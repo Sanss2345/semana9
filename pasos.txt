@@ -1,0 +1,13 @@
+Problema: dentro de un grupo de x personas debe haber una probabilidad de que cumplan años el mismo dia, si son 20 personas existe
+probabilidad, si no cumplen el mismo las dos personas con la diferencia mas pequeña entre cumpleaños
+
+1.Inicio 
+2.ingrese tamaño del grupo
+3.Para cada nombre: 
+    colocar dia de cumpleaños
+    colocar mes de cumpleaños
+4.convertir a dia del año es decir(25 enero = dia 25 del año)
+5.comparar dias y ordernar
+6.comparar distancia, si son iguales guardar e imprimir en formato dia/mes, imprimir fecha de cumpleaños si no, guardar dias cercanos
+restar e imprimir los cumpleaños y  la diferencia de dias 
+7. fin
